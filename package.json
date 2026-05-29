@@ -1,0 +1,15 @@
+{
+  "name": "redis-node-setup",
+  "version": "1.0.0",
+  "description": "Redis and MongoDB integration project",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "ioredis": "^5.4.1",
+    "mongoose": "^8.7.0"
+  }
+}
